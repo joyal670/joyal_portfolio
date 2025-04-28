@@ -23,6 +23,40 @@ class CareerSectionWidget extends StatelessWidget {
         ),
         SizedBox(height: AppMargin.dm_14),
         Text(
+          "Professional Experience",
+          style: TextStyle(
+            color: AppColor.white,
+            fontSize: AppFontSize.font_20,
+            fontWeight: AppFont.fontWeightRegular,
+          ),
+        ),
+        SizedBox(height: AppMargin.dm_18),
+        CareerDetailsWidget(
+          count: "February 2024 – Present",
+          title: 'Technopalette Solutions, Infopark phase 2, Kakkanad, Kochi, India',
+        ),
+        SizedBox(height: AppMargin.dm_18),
+        CareerDetailsWidget(
+          count: "November 2023 – January 2024",
+          title: 'Apaniot Smart Solutions LLC, Dubai, UAE',
+        ),
+        SizedBox(height: AppMargin.dm_18),
+        CareerDetailsWidget(
+          count: "December 2020 - September 2023",
+          title: 'IROID Technologies, Kochi, India',
+        ),
+        SizedBox(height: AppMargin.dm_18),
+        CareerDetailsWidget(
+          count: "May 2020 – November 2020",
+          title: 'Freelance',
+        ),
+        SizedBox(height: AppMargin.dm_18),
+        CareerDetailsWidget(
+          count: "January 2020 – March 2020",
+          title: 'Srishti Innovative, Technopark, Trivandrum, India',
+        ),
+        SizedBox(height: AppMargin.dm_28),
+        Text(
           "Education & Experience",
           style: TextStyle(
             color: AppColor.white,
@@ -32,23 +66,15 @@ class CareerSectionWidget extends StatelessWidget {
         ),
         SizedBox(height: AppMargin.dm_18),
         CareerDetailsWidget(
-          count: "March 2020 - Present",
-          title: 'Freelance Designer',
+          count:
+              "St Joseph College of Engineering and Technology, Palai, Kerala\nJuly 2018 - May 2020\nAPJ Abdul Kalam University with a CGPA of 8.3",
+          title: 'MASTER OF COMPUTER APPLICATION',
         ),
         SizedBox(height: AppMargin.dm_14),
         CareerDetailsWidget(
-          count: "July 2017 - December 2019",
-          title: 'Team Lead of Marketing',
-        ),
-        SizedBox(height: AppMargin.dm_14),
-        CareerDetailsWidget(
-          count: "July 2017 - December 2019",
-          title: 'Team Lead of Marketing',
-        ),
-        SizedBox(height: AppMargin.dm_14),
-        CareerDetailsWidget(
-          count: "July 2010 - February 2015",
-          title: 'Bachelor Degree of Information Technology',
+          count:
+              "Mar Augusthinose college, Ramapuram Kerala\nJuly 2015 – March 2018\nMahatma Gandhi University with CGPA of 8.1",
+          title: 'BACHELOR OF COMPUTER APPLICATION',
         ),
       ],
     );

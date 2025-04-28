@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:portfolio/features/landing/presentation/widgets/conclusion_section_widget.dart';
 import 'package:portfolio/features/landing/presentation/widgets/profile_details_widget.dart';
 import 'package:portfolio/features/landing/presentation/widgets/skils_section_widget.dart';
 import 'package:visibility_detector/visibility_detector.dart';
@@ -7,10 +8,7 @@ import '../../../theme/app_margin.dart';
 import '../../../utils/platform_utils.dart';
 import 'widgets/about_section_widget.dart';
 import 'widgets/career_section_widget.dart';
-import 'widgets/contact_section_widget.dart';
-import 'widgets/portfolio_section_widget.dart';
 import 'widgets/prifile_image_widget.dart';
-import 'widgets/service_section_widget.dart';
 
 class LandingPage extends StatefulWidget {
   const LandingPage({super.key});
@@ -73,14 +71,16 @@ class _LandingPageState extends State<LandingPage> {
       _buildAnimatedSection(const AboutSectionWidget(), 'about_section'),
       SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
       _buildAnimatedSection(const CareerSectionWidget(), 'career_section'),
-      SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
-      _buildAnimatedSection(const ServiceSectionWidget(), 'service_section'),
+      // SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
+      // _buildAnimatedSection(const ServiceSectionWidget(), 'service_section'),
       SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
       _buildAnimatedSection(const SkillsSectionWidget(), 'skills_section'),
+      // SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
+      // _buildAnimatedSection(const PortfolioSectionWidget(), 'portfolio_section'),
+      // SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
+      // _buildAnimatedSection(const ContactSectionWidget(), 'contact_section'),
       SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
-      _buildAnimatedSection(const PortfolioSectionWidget(), 'portfolio_section'),
-      SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
-      _buildAnimatedSection(const ContactSectionWidget(), 'contact_section'),
+      _buildAnimatedSection(const ConclusionSectionWidget(), 'conclusion_section'),
       const SizedBox(height: AppMargin.dm_100),
     ];
   }

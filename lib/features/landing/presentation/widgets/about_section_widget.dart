@@ -23,7 +23,7 @@ class AboutSectionWidget extends StatelessWidget {
         ),
         SizedBox(height: AppMargin.dm_14),
         Text(
-          "Every great design begin with an even better story",
+          "Versatile Mobile App Developer",
           style: TextStyle(
             color: AppColor.white,
             fontSize: AppFontSize.font_20,
@@ -32,7 +32,7 @@ class AboutSectionWidget extends StatelessWidget {
         ),
         SizedBox(height: AppMargin.dm_14),
         Text(
-          "Since beginning my journey as a freelance designer nearly 8 years ago, I've done remote work for agencies, consulted for startups, and collaborated with talented people to create digital products for both business and consumer use. I'm quietly confident, naturally curious, and perpetually working on improving my chopsone design problem at a time.",
+          "With 3.1 years of experience in native Android development and 1.2 years of hands-on expertise in Flutter, I specialize in designing and building high-quality mobile applications that deliver seamless user experiences. My background in Android development has equipped me with in-depth knowledge of platform-specific capabilities, enabling me to create robust and feature-rich native apps tailored to diverse user needs.\n\nLeveraging my proficiency in Flutter, I excel in crafting cross-platform solutions that maintain high performance, aesthetic consistency, and functionality across both Android and iOS platforms. I prioritize writing clean, maintainable code and implementing best practices to ensure scalable and efficient development.",
           style: TextStyle(
             color: AppColor.grey,
             fontSize: AppFontSize.font_10,

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../../theme/app_margin.dart';
 
@@ -11,7 +12,7 @@ class ProfileImageWidget extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
         Image.asset(
-          'assets/images/person.png',
+          'assets/images/1720.jpg',
           height: AppMargin.dm_400,
         ),
         const SizedBox(height: AppMargin.dm_14),
@@ -19,26 +20,28 @@ class ProfileImageWidget extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Image.asset(
-              'assets/icons/linkdin.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+            TextButton(
+              onPressed: () {
+                _launchUrl('https://www.linkedin.com/in/joyal-jose-2285a3181/');
+              },
+              child: Image.asset(
+                'assets/icons/linkdin.png',
+                width: AppMargin.dm_20,
+                height: AppMargin.dm_20,
+              ),
             ),
-            Image.asset(
-              'assets/icons/social-x.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
-            ),
-            Image.asset(
-              'assets/icons/instagram.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
-            ),
-            Image.asset(
-              'assets/icons/facebook.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
-            ),
+            TextButton(
+              onPressed: () {
+                _launchUrl('https://github.com/joyal670/');
+              },
+              child: Image.asset(
+                'assets/images/github.png',
+                width: AppMargin.dm_20,
+                height: AppMargin.dm_20,
+                fit: BoxFit.contain,
+                color: Colors.white70,
+              ),
+            )
           ],
         ),
         const SizedBox(height: AppMargin.dm_24),
@@ -48,5 +51,11 @@ class ProfileImageWidget extends StatelessWidget {
         ),
       ],
     );
+  }
+
+  Future<void> _launchUrl(String url) async {
+    if (!await launchUrl(Uri.parse(url))) {
+      throw Exception('Could not launch $url');
+    }
   }
 }

@@ -10,10 +10,10 @@ class SkillsSectionWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
+    return const Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Skills',
           style: TextStyle(
             color: AppColor.green,
@@ -21,8 +21,8 @@ class SkillsSectionWidget extends StatelessWidget {
             fontWeight: AppFont.fontWeightRegular,
           ),
         ),
-        const SizedBox(height: AppMargin.dm_14),
-        const Text(
+        SizedBox(height: AppMargin.dm_14),
+        Text(
           "My skills and knowledge",
           style: TextStyle(
             color: AppColor.white,
@@ -30,45 +30,142 @@ class SkillsSectionWidget extends StatelessWidget {
             fontWeight: AppFont.fontWeightRegular,
           ),
         ),
-        const SizedBox(height: AppMargin.dm_30),
+        SizedBox(height: AppMargin.dm_30),
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Image.asset(
-              'assets/icons/vector.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+            Text(
+              'Dart & Flutter',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
             ),
-            Image.asset(
-              'assets/icons/figma_svg.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+            Text(
+              'Kotlin & Java',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
             ),
-            Image.asset(
-              'assets/icons/blender.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+            Text(
+              'Git & GitHub',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
             ),
-            Image.asset(
-              'assets/icons/photoshop_svg.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+            Text(
+              'Firebase',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
             ),
-            Image.asset(
-              'assets/icons/illustrator.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+            Text(
+              'Riverpod',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
             ),
-            Image.asset(
-              'assets/icons/after_effect.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+            Text(
+              'Freezed',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
             ),
-            Image.asset(
-              'assets/icons/miro_svg.png',
-              width: AppMargin.dm_20,
-              height: AppMargin.dm_20,
+          ],
+        ),
+        SizedBox(height: AppMargin.dm_16),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            Text(
+              'Clean Architecture',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
+            ),
+            Text(
+              'MVVM',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
+            ),
+            Text(
+              'JIRA',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
+            ),
+            Text(
+              'Rest APIs integration',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
+            ),
+          ],
+        ),
+        SizedBox(height: AppMargin.dm_16),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            Text(
+              'Solid debugging and problem-solving skills',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
+            ),
+          ],
+        ),
+        SizedBox(height: AppMargin.dm_16),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            Text(
+              'Excellent time management skills',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
+            ),
+          ],
+        ),
+        SizedBox(height: AppMargin.dm_16),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            Text(
+              'Interpersonal communication and collaboration skills',
+              style: TextStyle(
+                color: AppColor.grey,
+                fontSize: AppFontSize.font_09,
+                fontWeight: AppFont.fontWeightRegular,
+              ),
             ),
           ],
         ),

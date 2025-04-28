@@ -24,16 +24,24 @@ class ProfileDetailsWidget extends StatelessWidget {
         ),
         SizedBox(height: AppMargin.dm_14),
         Text(
-          "I'm Jonathan, UX/UI Designer and no-code Developer",
+          "I'm Joyal,",
           style: TextStyle(
             color: AppColor.white,
             fontSize: AppFontSize.font_28,
             fontWeight: AppFont.fontWeightRegular,
           ),
         ),
+        Text(
+          "Mobile App Developer",
+          style: TextStyle(
+            color: AppColor.white,
+            fontSize: AppFontSize.font_24,
+            fontWeight: AppFont.fontWeightRegular,
+          ),
+        ),
         SizedBox(height: AppMargin.dm_14),
         Text(
-          "I craft elegant solutions to complex problems, and I gives me pleasure. I'm living in Berlin with my loving wife and cute daughter.",
+          "Mobile app developer with 3.1 years in native Android and 1.2 years in Flutter. Proficient in building seamless, innovative applications, blending native expertise with cross-platform adaptability to create impactful, high-performing solutions tailored to evolving industry demands.",
           style: TextStyle(
             color: AppColor.grey,
             fontSize: AppFontSize.font_10,
@@ -55,12 +63,6 @@ class ProfileDetailsWidget extends StatelessWidget {
               child: ProjectCountWidget(
                 count: '10+',
                 title: 'Completed Project',
-              ),
-            ),
-            Expanded(
-              child: ProjectCountWidget(
-                count: '4+',
-                title: 'Happy Client',
               ),
             ),
           ],
