@@ -4,7 +4,8 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../../../theme/app_margin.dart';
 
 class ProfileImageWidget extends StatelessWidget {
-  const ProfileImageWidget({super.key});
+  const ProfileImageWidget({super.key, required this.onClickHireMe});
+  final void Function() onClickHireMe;
 
   @override
   Widget build(BuildContext context) {
@@ -12,7 +13,7 @@ class ProfileImageWidget extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
         Image.asset(
-          'assets/images/1720.jpg',
+          'assets/images/profile_picture.jpeg',
           height: AppMargin.dm_400,
         ),
         const SizedBox(height: AppMargin.dm_14),
@@ -46,16 +47,16 @@ class ProfileImageWidget extends StatelessWidget {
         ),
         const SizedBox(height: AppMargin.dm_24),
         OutlinedButton(
-          onPressed: () {},
+          onPressed: onClickHireMe,
           child: const Text('Hire me'),
         ),
       ],
     );
   }
+}
 
-  Future<void> _launchUrl(String url) async {
-    if (!await launchUrl(Uri.parse(url))) {
-      throw Exception('Could not launch $url');
-    }
+Future<void> _launchUrl(String url) async {
+  if (!await launchUrl(Uri.parse(url))) {
+    throw Exception('Could not launch $url');
   }
 }

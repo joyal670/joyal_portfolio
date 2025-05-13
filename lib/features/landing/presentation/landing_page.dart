@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:portfolio/features/landing/presentation/widgets/conclusion_section_widget.dart';
 import 'package:portfolio/features/landing/presentation/widgets/profile_details_widget.dart';
 import 'package:portfolio/features/landing/presentation/widgets/skils_section_widget.dart';
+import 'package:url_launcher/url_launcher.dart';
 import 'package:visibility_detector/visibility_detector.dart';
 
 import '../../../theme/app_margin.dart';
@@ -43,7 +44,11 @@ class _LandingPageState extends State<LandingPage> {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Expanded(flex: 1, child: ProfileImageWidget()),
+        Expanded(
+            flex: 1,
+            child: ProfileImageWidget(
+              onClickHireMe: () => _launchEmail(),
+            )),
         Expanded(
           flex: 2,
           child: Column(
@@ -64,7 +69,12 @@ class _LandingPageState extends State<LandingPage> {
 
   List<Widget> _buildSections({required bool isWeb}) {
     return [
-      if (!isWeb) _buildAnimatedSection(const ProfileImageWidget(), 'profile_image'),
+      if (!isWeb)
+        _buildAnimatedSection(
+            ProfileImageWidget(
+              onClickHireMe: () => _launchEmail(),
+            ),
+            'profile_image'),
       SizedBox(height: isWeb ? AppMargin.dm_60 : AppMargin.dm_00),
       _buildAnimatedSection(const ProfileDetailsWidget(), 'profile_details'),
       SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_130),
@@ -81,6 +91,8 @@ class _LandingPageState extends State<LandingPage> {
       // _buildAnimatedSection(const ContactSectionWidget(), 'contact_section'),
       SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
       _buildAnimatedSection(const ConclusionSectionWidget(), 'conclusion_section'),
+      // SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
+      // _buildAnimatedSection(const ContactSectionWidget(), 'contact_section'),
       const SizedBox(height: AppMargin.dm_100),
     ];
   }
@@ -109,5 +121,44 @@ class _LandingPageState extends State<LandingPage> {
         ),
       ),
     );
+  }
+}
+
+/*
+Future<void> _launchEmail() async {
+  const emailId = 'joyal670@gmail.com';
+  const subject = 'Freelance Opportunity / Job Inquiry';
+  const body =
+      'Hi Joyal,\n\nI came across your portfolio and would like to discuss a potential opportunity with you.\n\nThanks,\n[Your Name]';
+  try {
+    await launchUrl(Uri.parse("mailto:$emailId?subject=$subject&body=$body"));
+  } catch (e) {
+    print(e);
+  }
+}
+*/
+
+Future<void> _launchEmail() async {
+  const emailId = 'joyal670@gmail.com';
+  const subject = 'Job Inquiry';
+  const body = '''
+Hi Joyal,
+
+I came across your portfolio and would like to discuss a potential opportunity with you.
+
+Thanks,
+[Your Name]
+''';
+
+  final uri = Uri.parse(
+    'mailto:$emailId?subject=${Uri.encodeComponent(subject)}&body=${Uri.encodeComponent(body)}',
+  );
+
+  try {
+    if (!await launchUrl(uri, mode: LaunchMode.platformDefault)) {
+      throw Exception('Could not open email client');
+    }
+  } catch (e) {
+    print('Error launching email: $e');
   }
 }
