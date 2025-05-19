@@ -12,9 +12,12 @@ class ProfileImageWidget extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        Image.asset(
-          'assets/images/profile_picture.jpeg',
-          height: AppMargin.dm_400,
+        ClipRRect(
+          borderRadius: BorderRadius.circular(AppMargin.dm_10),
+          child: Image.asset(
+            'assets/images/profile_picture.jpeg',
+            height: AppMargin.dm_400,
+          ),
         ),
         const SizedBox(height: AppMargin.dm_14),
         Row(

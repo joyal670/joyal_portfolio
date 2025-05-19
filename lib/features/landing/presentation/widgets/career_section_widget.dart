@@ -33,26 +33,31 @@ class CareerSectionWidget extends StatelessWidget {
         SizedBox(height: AppMargin.dm_18),
         CareerDetailsWidget(
           count: "February 2024 – Present",
+          value: 'Flutter Developer',
           title: 'Technopalette Solutions, Infopark phase 2, Kakkanad, Kochi, India',
         ),
         SizedBox(height: AppMargin.dm_18),
         CareerDetailsWidget(
           count: "November 2023 – January 2024",
+          value: 'Flutter Developer',
           title: 'Apaniot Smart Solutions LLC, Dubai, UAE',
         ),
         SizedBox(height: AppMargin.dm_18),
         CareerDetailsWidget(
           count: "December 2020 - September 2023",
+          value: 'Mobile Application Developer – Android and Flutter',
           title: 'IROID Technologies, Kochi, India',
         ),
         SizedBox(height: AppMargin.dm_18),
         CareerDetailsWidget(
           count: "May 2020 – November 2020",
+          value: 'Android Developer',
           title: 'Freelance',
         ),
         SizedBox(height: AppMargin.dm_18),
         CareerDetailsWidget(
           count: "January 2020 – March 2020",
+          value: 'Android Developer',
           title: 'Srishti Innovative, Technopark, Trivandrum, India',
         ),
         SizedBox(height: AppMargin.dm_28),
@@ -82,10 +87,16 @@ class CareerSectionWidget extends StatelessWidget {
 }
 
 class CareerDetailsWidget extends StatelessWidget {
-  const CareerDetailsWidget({super.key, required this.count, required this.title});
+  const CareerDetailsWidget({
+    super.key,
+    required this.count,
+    required this.title,
+    this.value,
+  });
 
   final String count;
   final String title;
+  final String? value;
 
   @override
   Widget build(BuildContext context) {
@@ -98,6 +109,15 @@ class CareerDetailsWidget extends StatelessWidget {
           fontWeight: AppFont.fontWeightRegular,
         ),
       ),
+      if (value != null)
+        Text(
+          value!.toUpperCase(),
+          style: const TextStyle(
+            color: AppColor.background,
+            fontSize: AppFontSize.font_12,
+            fontWeight: AppFont.fontWeightBold,
+          ),
+        ),
       Text(
         title,
         style: const TextStyle(
