@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:portfolio/features/landing/presentation/widgets/conclusion_section_widget.dart';
+import 'package:portfolio/features/landing/presentation/widgets/flutter_packages_section_widget.dart';
 import 'package:portfolio/features/landing/presentation/widgets/profile_details_widget.dart';
 import 'package:portfolio/features/landing/presentation/widgets/skils_section_widget.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -45,10 +46,12 @@ class _LandingPageState extends State<LandingPage> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Expanded(
-            flex: 1,
-            child: ProfileImageWidget(
-              onClickHireMe: () => _launchEmail(),
-            )),
+          flex: 1,
+          child: ProfileImageWidget(
+            onClickHireMe: () => _launchEmail(),
+            isMobile: false,
+          ),
+        ),
         Expanded(
           flex: 2,
           child: Column(
@@ -73,6 +76,7 @@ class _LandingPageState extends State<LandingPage> {
         _buildAnimatedSection(
             ProfileImageWidget(
               onClickHireMe: () => _launchEmail(),
+              isMobile: true,
             ),
             'profile_image'),
       SizedBox(height: isWeb ? AppMargin.dm_60 : AppMargin.dm_00),
@@ -81,6 +85,8 @@ class _LandingPageState extends State<LandingPage> {
       _buildAnimatedSection(const AboutSectionWidget(), 'about_section'),
       SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
       _buildAnimatedSection(const CareerSectionWidget(), 'career_section'),
+      SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
+      _buildAnimatedSection(const FlutterPackagesSectionWidget(), 'flutter_packages'),
       // SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),
       // _buildAnimatedSection(const ServiceSectionWidget(), 'service_section'),
       SizedBox(height: isWeb ? AppMargin.dm_120 : AppMargin.dm_80),

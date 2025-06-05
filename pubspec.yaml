@@ -38,6 +38,8 @@ dependencies:
   google_fonts: ^6.2.1
   visibility_detector: ^0.3.3
   url_launcher: ^6.3.1
+  particles_fly: ^0.0.9
+  parallax_rain: ^1.1.1
 
 
 dev_dependencies:

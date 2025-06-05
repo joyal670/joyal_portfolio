@@ -41,7 +41,7 @@ class ProfileDetailsWidget extends StatelessWidget {
         ),
         SizedBox(height: AppMargin.dm_14),
         Text(
-          "Mobile app developer with 3.1 years in native Android and 1.2 years in Flutter. Proficient in building seamless, innovative applications, blending native expertise with cross-platform adaptability to create impactful, high-performing solutions tailored to evolving industry demands.",
+          "Mobile app developer with 4+ years of experience, 3.1 years in native Android and 1.7 years in Flutter. Proficient in creating high-performance, cross-platform applications using Flutter. Passionate about crafting smooth user experiences and staying updated with modern development practices.",
           style: TextStyle(
             color: AppColor.grey,
             fontSize: AppFontSize.font_10,

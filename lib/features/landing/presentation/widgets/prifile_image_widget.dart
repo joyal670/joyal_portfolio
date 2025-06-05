@@ -1,24 +1,45 @@
 import 'package:flutter/material.dart';
+import 'package:particles_fly/particles_fly.dart';
+import 'package:portfolio/theme/app_color.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../../theme/app_margin.dart';
 
 class ProfileImageWidget extends StatelessWidget {
-  const ProfileImageWidget({super.key, required this.onClickHireMe});
+  const ProfileImageWidget({
+    super.key,
+    required this.onClickHireMe,
+    required this.isMobile,
+  });
   final void Function() onClickHireMe;
+
+  final bool isMobile;
 
   @override
   Widget build(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        ClipRRect(
-          borderRadius: BorderRadius.circular(AppMargin.dm_10),
-          child: Image.asset(
-            'assets/images/profile_picture.jpeg',
-            height: AppMargin.dm_400,
-          ),
+        // ClipRRect(
+        //   borderRadius: BorderRadius.circular(AppMargin.dm_10),
+        //   child: Image.asset(
+        //     'assets/images/profile_picture.jpeg',
+        //     height: AppMargin.dm_400,
+        //   ),
+        // ),
+        ParticlesFly(
+          width: isMobile ? AppMargin.dm_300 : AppMargin.dm_200,
+          height: AppMargin.dm_400,
+          connectDots: true,
+          numberOfParticles: 30,
+          speedOfParticles: 1,
+          isRandomColor: false,
+          enableHover: false,
+          particleColor: AppColor.white,
+          lineColor: AppColor.green,
+          awayAnimationDuration: const Duration(milliseconds: 10),
         ),
+
         const SizedBox(height: AppMargin.dm_14),
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
